@@ -1,0 +1,52 @@
+City Name,Year,Zone Name,Ward name,Ward No.,Waste Quantity (TPD),Collection Vehicle details-Type of Waste collection vehicle,Collection Vehicle details-Capacity (in cubic meters),Collection Vehicle details-Year of purchase,Collection Vehicle details-Nos of Vehicle,"Collection Vehicle details-Frequency of trips (Daily, Biweekly, Fortnightly, Monthly)"
+Shivamogga,2021,Shivamogga,Sahyadri Nagara ,1,9.631846391,"KA 14 C 2155, KA 14 B 2842",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Ashwth Nagara ,2,5.506620998,"KA 14 C 2188, 
+KA 14 C 2190,KA 14 B 2153",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Shanthi Nagara ,3,5.096161908,"KA 14 C 2184,
+KA 14 C 2194,KA 14 B 2092",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Malleshwara Nagara ,4,4.402954505,"KA 14 C 2197,
+KA 14 C 2200,KA 14 B 2839",3.0 CUM,2020-21,4,2 Trips
+Shivamogga,2021,Shivamogga,Gudde Kallu,5,7.43789794,"KA 14 C  2203,KA 14 B 2839",3.0 CUM,2020-21,4,2 Trips
+Shivamogga,2021,Shivamogga,Gadikoppa ,6,6.273443347,"KA 14 C  2202,
+KA 14 C 2199,KA 14 B 2109",3.0 CUM,2020-21,5,2 Trips
+Shivamogga,2021,Shivamogga,Kallahalli Kashipura ,7,3.493921466,"KA 14 C  2204,
+KA 14 C 2242,KA 14 B 2109",3.0 CUM,2020-21,5,2 Trips
+Shivamogga,2021,Shivamogga,JPN Nagara ,8,4.305916622,"KA 14 C  2198,
+KA 14 C 2209,KA 14 B 2843",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Gandhi Nagara ,9,4.146975263,"KA 14 C  2187,KA 14 B 2153 ",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Ravindra Nagara ,10,5.069392837,"KA 14 C  2206,KA 14 B 4961",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Basavanagudi ,11,3.86366926,"KA 14 C  2193,KA 14 B 4961",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Tank Mohalla ,12,4.109052412,"KA 14 C  2191,
+KA 14 C 2192,KA 14 B 2093",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Aramane Pradesh,13,4.522857636,"KA 14 C 2185,KA 14 B 2092",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Vidya Nagara ,14,4.428050509,"KA 14 C 2201,KA 14 B 2818",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Harige,15,4.08841792,"KA 14 C 2189,KA 14 B 2818",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Malavagoppa ,16,8.223124025,"KA 14 C 2186,KA 14 B 2840",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Goapala Gowda Extension,17,7.020746582,"KA 14 C  2208,
+KA 14 C 2207,KA 14 B 2171",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Vinoba Nagara South ,18,5.654408578,"KA 14 C  2205,
+KA 14 C 2196,KA 14 B 2152",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Sharavathi Nagara,19,4.371166233,"KA 14 C 2231,KA 14 B 2843",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Hosamane ,20,4.309820445,"KA 14 C 2232,KA 14 B 2845",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Durgigudi,21,4.188244247,"KA 14 C  2226,
+KA 14 C 2224,KA 14 B 2093",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Gandhi Bazar West ,22,3.469383151,"KA 14 C 2195,KA 14 B 4963",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Gandhi Bazar East ,23,6.778709564,"KA 14 C 2230,KA 14 B 2108",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,KHB Gopala,24,5.991252723,"KA 14 C  2216,
+KA 14 C 2234, KA 14 B 2841",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,J. P. Nagara ,25,5.397871647,"KA 14 C 2227,KA 14 B 2171",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Ashoka Nagara ,26,4.492184742,"KA 14 C  2228,
+KA 14 C 2225, KA 14 B 2841",3.0 CUM,2020-21,5,2 Trips
+Shivamogga,2021,Shivamogga,Milaghatta,27,5.826176785,"KA 14 C  2218,
+KA 14 C 2229, KA 14 B 2841",3.0 CUM,2020-21,5,2 Trips
+Shivamogga,2021,Shivamogga,R. M. L. Nagara ,28,6.332558379,"KA 14 C  2223,
+KA 14 C 2217,KA 14 B 4962",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Azad Nagara ,29,3.728150838,"KA 14 C 2219,KA 14 B 2172",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Seegehatti ,30,3.575344057,"KA 14 C 2220,KA 14 B 4962",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Mandli,31,5.922656978,"KA 14 C 2233,KA 14 B 2844",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,Tippu Nagara Left Side ,32,4.385666147,"KA 14 C 2221,",3.0 CUM,2020-21,2,2 Trips
+Shivamogga,2021,Shivamogga,"New Mandli, Arakere ",33,3.943418785,"KA 14 C  2244,
+KA 14 C 2243,KA 14 B 4962",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Vidya Nagara  South,34,5.810561493,"KA 14 C  2245,
+KA 14 C 2271,",3.0 CUM,2020-21,3,2 Trips
+Shivamogga,2021,Shivamogga,Sulebylu,35,4.139725306,KA 14 C 2272,3.0 CUM,2020-21,3,2 Trips
